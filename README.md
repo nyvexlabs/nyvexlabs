@@ -12,7 +12,7 @@
 
 ## 👋 Qui est derrière
 
-Je m'appelle **Mahamadou Baradji**. Je suis étudiant en **BTS CIEL option A** (informatique et réseaux) à Paris et technicien réparateur en parallèle.
+Je suis étudiant en **BTS CIEL option A** (informatique et réseaux) à Paris et technicien réparateur en parallèle.
 
 Nyvex est mon projet personnel : je le conçois, je l'héberge et je le sécurise moi-même, en apprenant au fur et à mesure.
 
