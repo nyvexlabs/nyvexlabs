@@ -40,6 +40,12 @@ Nyvex est mon projet personnel : je le conçois, je l'héberge et je le sécuris
 - [**nyvex-agent**](https://github.com/nyvexlabs/nyvex-agent) : l'agent de sécurité Nyvex pour Windows et Linux, avec empreintes vérifiables.
 - [**Lumen**](https://github.com/nyvexlabs/Lumen) : un jeu de plateforme en HTML5.
 
+## 🛒 Boutique
+
+- [**NYVEX Boot Themes**](https://nyvexx.itch.io/nyvex-boot-themes) : thèmes de démarrage au style NYVEX pour **GRUB** et **Ventoy**, sur itch.io. Pour personnaliser l'écran de démarrage de ton PC ou de ta clé multiboot.
+
+👉 Toutes mes créations : [nyvexx.itch.io](https://nyvexx.itch.io)
+
 ## 📫 Contact
 
 nexatek.france@gmail.com
